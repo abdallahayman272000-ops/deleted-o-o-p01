@@ -1,0 +1,16 @@
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.exe
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.deps.json
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.runtimeconfig.json
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.runtimeconfig.dev.json
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.dll
+D:\Games\C# rout\first oop Assigment\first oop Assigment\bin\Debug\net10.0\first oop Assigment.pdb
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.AssemblyInfoInputs.cache
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.AssemblyInfo.cs
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.csproj.CoreCompileInputs.cache
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.dll
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\refint\first oop Assigment.dll
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.pdb
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oop Assigment.genruntimeconfig.cache
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\ref\first oop Assigment.dll
+D:\Games\C# rout\first oop Assigment\first oop Assigment\obj\Debug\net10.0\first oo.B9C6EA26.Up2Date

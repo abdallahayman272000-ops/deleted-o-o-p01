@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Games\\C# rout\\first oop Assigment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|d:\\games\\c# rout\\first oop assigment\\first oop assigment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|solutionrelative:first oop assigment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|d:\\games\\c# rout\\first oop assigment\\first oop assigment\\bigquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|solutionrelative:first oop assigment\\bigquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|d:\\games\\c# rout\\first oop assigment\\first oop assigment\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{703F2101-25C5-4F80-940A-00199DF56035}|first oop Assigment\\first oop Assigment.csproj|solutionrelative:first oop assigment\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bigQuestion.cs",
+              "DocumentMoniker": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\bigQuestion.cs",
+              "RelativeDocumentMoniker": "first oop Assigment\\bigQuestion.cs",
+              "ToolTip": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\bigQuestion.cs",
+              "RelativeToolTip": "first oop Assigment\\bigQuestion.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAswKAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:24:01.343Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "shipment.cs",
+              "DocumentMoniker": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\shipment.cs",
+              "RelativeDocumentMoniker": "first oop Assigment\\shipment.cs",
+              "ToolTip": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\shipment.cs",
+              "RelativeToolTip": "first oop Assigment\\shipment.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:18:02.105Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\Program.cs",
+              "RelativeDocumentMoniker": "first oop Assigment\\Program.cs",
+              "ToolTip": "D:\\Games\\C# rout\\first oop Assigment\\first oop Assigment\\Program.cs",
+              "RelativeToolTip": "first oop Assigment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:09:23.779Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
